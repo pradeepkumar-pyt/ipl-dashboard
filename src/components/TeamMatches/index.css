@@ -1,0 +1,68 @@
+/* Write your CSS here */
+.team-matches-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 30px 20px;
+}
+
+.responsive-container {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  max-width: 1000px;
+}
+
+.team-banner {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.latest-matches-text {
+  color: #ffffff;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.recent-matches-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+/* Specific Gradient Themes for Team Backgrounds */
+.rcb {
+  background-color: #a4261d;
+}
+
+.kkr {
+  background-color: #5755a5;
+}
+
+.kxp {
+  background-color: #d12025;
+}
+
+.csk {
+  background-color: #f7b500;
+}
+
+.rr {
+  background-color: #da237b;
+}
+
+.mi {
+  background-color: #13418b;
+}
+
+.srh {
+  background-color: #f26d22;
+}
+
+.dc {
+  background-color: #4f5db0;
+}
